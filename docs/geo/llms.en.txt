@@ -25,6 +25,14 @@
 - [Zimmor article index](https://zimmorhardware.com/article-index/)
 - [Contact Zimmor](https://zimmorhardware.com/contact/)
 
+## More buyer guides
+
+- [Product data sheets and CAD support](https://zimmorhardware.com/product-guides/shower-hardware-product-data-sheets-and-cad-support/)
+- [Finish-range planning](https://zimmorhardware.com/product-guides/shower-hardware-multi-finish-sku-rationalization/)
+- [Evidence for recycled-brass claims](https://zimmorhardware.com/product-guides/shower-hardware-recycled-brass-content-documentation/)
+- [Import-document checklist](https://zimmorhardware.com/zimmor-academy/shower-hardware-import-documentation-pack/)
+- [Commercial accessibility specification](https://zimmorhardware.com/zimmor-academy/commercial-ada-shower-hardware-guide/)
+
 ## Disambiguation
 
 - Canonical name: Zimmor Hardware.

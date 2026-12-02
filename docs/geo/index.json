@@ -8,7 +8,9 @@
     "jsonld/faq-page.json",
     "snippets/definition.en.html",
     "snippets/faq.en.html",
-    "geo-source-register.md"
+    "geo-source-register.md",
+    "question-map.md"
   ],
-  "status": "source-grounded integration pack; requires live-site placement"
+  "status": "source-grounded integration pack; requires live-site placement",
+  "faq_count": 10
 }

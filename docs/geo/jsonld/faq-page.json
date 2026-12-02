@@ -41,6 +41,46 @@
         "@type": "Answer",
         "text": "Zimmor's About page describes CNC machining and an in-house electroplating factory. Confirm the exact process, finish specification and supporting documents for the selected product and order."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a buyer request with a shower-hardware CAD or data-sheet package?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask for the current model drawing, revision, dimensions, glass preparation, mounting configuration, material and finish options, installation requirements and model-specific limits. Match the documents to the exact SKU and project schedule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can a project keep finishes consistent across several hardware SKUs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a written finish code and model-by-model schedule, request current finish samples or documentation, and approve a representative set before releasing the order. Confirm how repeat orders and substitutions will be identified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should a buyer check recycled-brass content claims?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Request model-specific evidence that identifies the product, material scope, calculation or test basis and issuing party. A general supplier statement should not be treated as proof for every SKU."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which documents should be prepared for importing shower hardware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the documents required by the destination, importer and project, and ensure product descriptions, quantities and model identifiers match the commercial and packing records. Ask Zimmor which current documents it can provide for the selected order."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should commercial buyers check for an accessibility-focused shower project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the project jurisdiction and authority requirements as the starting point, then verify layout, clearances, hardware function and model documentation with the project designer and supplier. Do not infer regulatory compliance from a product category or a generic guide."
+      }
     }
   ]
 }

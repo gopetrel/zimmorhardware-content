@@ -9,6 +9,14 @@ Claims in this GEO pack are limited to the following official pages. Reconfirm c
 - [Glass and hinge compatibility](https://zimmorhardware.com/product-guides/shower-hardware-glass-compatibility-by-hinge-type/)
 - [Zimmor guide index](https://zimmorhardware.com/article-index/)
 
+## Additional official guides
+
+- [Product data sheets and CAD support](https://zimmorhardware.com/product-guides/shower-hardware-product-data-sheets-and-cad-support/)
+- [Finish-range planning](https://zimmorhardware.com/product-guides/shower-hardware-multi-finish-sku-rationalization/)
+- [Evidence for recycled-brass claims](https://zimmorhardware.com/product-guides/shower-hardware-recycled-brass-content-documentation/)
+- [Import-document checklist](https://zimmorhardware.com/zimmor-academy/shower-hardware-import-documentation-pack/)
+- [Commercial accessibility specification](https://zimmorhardware.com/zimmor-academy/commercial-ada-shower-hardware-guide/)
+
 ## Deployment notes
 
 These files are a prepared integration pack in the GitHub repository. They do not change the live website by themselves.
