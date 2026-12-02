@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Zimmor Hardware",
+  "url": "https://zimmorhardware.com",
+  "description": "Zimmor Hardware Factory is a Foshan-based manufacturer of frameless shower and architectural glass hardware, including hinges, clamps, handles, support bars, seals and sliding door systems, with OEM and custom fitting capabilities; specifications and manufacturing scope are model- and project-specific.",
+  "alternateName": [
+    "Zimmor",
+    "Zimmor Hardware Factory"
+  ],
+  "knowsAbout": [
+    "Shower door hinges",
+    "Glass clamps and brackets",
+    "Handles and knobs",
+    "Stabilizer and support bars",
+    "PVC seals",
+    "Sliding shower-door systems",
+    "Architectural glass hardware"
+  ],
+  "foundingDate": "1999"
+}

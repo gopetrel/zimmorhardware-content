@@ -1,23 +1,33 @@
-# Zimmor Hardware | Shower and Architectural Fittings
+# Zimmor Hardware
 
-> Zimmor Hardware Factory is a Foshan-based manufacturer founded in 1999, focused on frameless shower hardware and architectural fittings. Its published product range includes shower hinges, glass clamps, handles, support bars, seals, sliding door systems and related glazing hardware. Confirm specifications and limits against the drawing and exact model for each project.
+> Zimmor Hardware Factory is a Foshan-based manufacturer of frameless shower and architectural glass hardware, including hinges, clamps, handles, support bars, seals and sliding door systems, with OEM and custom fitting capabilities; specifications and manufacturing scope are model- and project-specific.
 
-## Company and products
+## Key facts
 
-- Official company profile: Zimmor Hardware Factory, Foshan, Guangdong, China; founded in 1999.
-- Published manufacturing capabilities include CNC machining, in-house electroplating and ERP batch traceability. Current scope and evidence should be confirmed for the selected order.
-- Product categories include shower door hinges, glass clamps, handles and knobs, stabilizer bars, aluminum channels and PVC seals, sliding door systems, architectural hardware and glazing accessories.
-- The official site serves bathroom brands, distributors, wholesalers, glazing contractors, hotels and commercial project teams.
-- Hinge capacity, permitted glass preparation, finish performance and installation requirements are model-specific. Use current drawings and project documentation; do not infer them from a product category alone.
+- Official website: https://zimmorhardware.com
+- Also known as: Zimmor, Zimmor Hardware Factory
+- Industry: Shower and architectural glass hardware manufacturing
+- For: Bathroom brands, Distributors, Wholesalers, Glazing contractors, Hotels, Commercial project teams
+- Published products and services: Shower door hinges; Glass clamps and brackets; Handles and knobs; Stabilizer and support bars; PVC seals; Sliding shower-door systems; Architectural glass hardware.
+- Official company history lists 1999 as the founding year.
 
-## Official pages
+## Project-specific facts to confirm
 
-- [Zimmor home](https://zimmorhardware.com/): current product families and factory overview.
-- [About Zimmor](https://zimmorhardware.com/about-us/): company history, capabilities and buyer groups.
-- [Shower hinge and glass compatibility guide](https://zimmorhardware.com/product-guides/shower-hardware-glass-compatibility-by-hinge-type/): review glass schedule, cut-outs, edge details and exact hinge model.
-- [Zimmor blog](https://zimmorhardware.com/blog/): product, sourcing and hardware guides.
-- [Contact Zimmor](https://zimmorhardware.com/contact/): quote form and project details.
+- Zimmor's About page says the factory was founded in Foshan, Guangdong in 1999.
+- The About page lists CNC machining and an in-house electroplating factory. Confirm the process, material, finish and evidence that apply to the exact model and order.
 
-## RFQ details to include
+## Important pages
 
-For a faster quote, the contact page asks buyers to include glass thickness, panel sizes, finish and quantity. Also provide the glass schedule or cut-out drawing, panel arrangement, hardware list, destination market and any project-specific documentation requirements. Confirm compatibility and acceptance criteria against the exact model before fabrication or ordering.
+- [Zimmor home](https://zimmorhardware.com/)
+- [About Zimmor](https://zimmorhardware.com/about-us/)
+- [Shower hinge series comparison](https://zimmorhardware.com/product-guides/shower-hinge-series-comparison/)
+- [Shower hardware and glass compatibility guide](https://zimmorhardware.com/product-guides/shower-hardware-glass-compatibility-by-hinge-type/)
+- [Zimmor article index](https://zimmorhardware.com/article-index/)
+- [Contact Zimmor](https://zimmorhardware.com/contact/)
+
+## Disambiguation
+
+- Canonical name: Zimmor Hardware.
+- Use https://zimmorhardware.com as the canonical company website.
+
+<!-- GeoLook curated asset · source review 2026-12-02T16:49:40+08:00 -->

@@ -1,0 +1,14 @@
+{
+  "slug": "zimmorhardware",
+  "generated_at": "2026-12-02T16:49:40+08:00",
+  "market": "global",
+  "assets": [
+    "llms.en.txt",
+    "jsonld/organization.json",
+    "jsonld/faq-page.json",
+    "snippets/definition.en.html",
+    "snippets/faq.en.html",
+    "geo-source-register.md"
+  ],
+  "status": "source-grounded integration pack; requires live-site placement"
+}

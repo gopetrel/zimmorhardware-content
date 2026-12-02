@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What products does Zimmor Hardware manufacture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zimmor's published range includes shower hinges, glass clamps and brackets, handles and knobs, stabilizer bars, seals, sliding door systems and architectural glass hardware. Confirm the exact model and finish in the current catalogue and drawing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I select a shower hinge for a project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Shortlist by the exact glass schedule, door dimensions and weight, hinge angle, glass preparation, edge profile and finish. Check the current drawing and model limits before ordering; a series guide is a pre-selection aid."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I choose a hinge by product photo alone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Zimmor's hinge guide notes that similar-looking models can differ in back plates, covers or mounting details. Verify the model number, hole pattern and current product drawing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What information should I send for a shower-hardware quote?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send the glass schedule, panel dimensions and thickness, door weight or calculation inputs, cut-outs and hole positions, mounting configuration, required opening angle, finish, quantities, project location and current drawings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What manufacturing capabilities does Zimmor publish?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zimmor's About page describes CNC machining and an in-house electroplating factory. Confirm the exact process, finish specification and supporting documents for the selected product and order."
+      }
+    }
+  ]
+}

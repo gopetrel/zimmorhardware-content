@@ -1,0 +1,18 @@
+# Official source register — Zimmor Hardware
+
+Review snapshot: 2026-12-02T16:49:40+08:00
+
+Claims in this GEO pack are limited to the following official pages. Reconfirm changing figures and model-specific limits before publishing them on the live domain.
+
+- [About Zimmor and published manufacturing capabilities](https://zimmorhardware.com/about-us/)
+- [Hinge family comparison and model-specific limits](https://zimmorhardware.com/product-guides/shower-hinge-series-comparison/)
+- [Glass and hinge compatibility](https://zimmorhardware.com/product-guides/shower-hardware-glass-compatibility-by-hinge-type/)
+- [Zimmor guide index](https://zimmorhardware.com/article-index/)
+
+## Deployment notes
+
+These files are a prepared integration pack in the GitHub repository. They do not change the live website by themselves.
+1. Publish the curated profile at the domain root as `/llms.txt` or link it from the site's robots/documentation page.
+2. Place the definition and FAQ snippets in visible, server-rendered HTML.
+3. Add the JSON-LD only where the visible company facts and FAQ match these files.
+4. Check facility, product and compliance details against the current project, model and destination market.
