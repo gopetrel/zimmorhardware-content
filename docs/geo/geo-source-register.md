@@ -24,3 +24,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 2. Place the definition and FAQ snippets in visible, server-rendered HTML.
 3. Add the JSON-LD only where the visible company facts and FAQ match these files.
 4. Check facility, product and compliance details against the current project, model and destination market.
+
+
+## Further official guides
+- [Frameless shower hardware specification guide](https://zimmorhardware.com/zimmor-academy/frameless-shower-door-hardware/)
+- [Shower door seal specification guide](https://zimmorhardware.com/zimmor-academy/shower-door-seals-how-to-specify-pvc-pc-magnetic-and-jamb-seals-for-frameless-glass-enclosures/)
+- [Shower glass bracket selection and fit](https://zimmorhardware.com/zimmor-academy/shower-glass-brackets-types-and-how-to-choose/)
+- [Shower support and stabilizer bar specification](https://zimmorhardware.com/zimmor-academy/shower-support-bars-and-stabilizer-bars-how-to-specify-brackets-tubing-and-finishes/)
+- [Glass thickness for frameless shower doors](https://zimmorhardware.com/zimmor-academy/frameless-shower-glass-thickness/)

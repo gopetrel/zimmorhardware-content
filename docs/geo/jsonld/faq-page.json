@@ -81,6 +81,46 @@
         "@type": "Answer",
         "text": "Use the project jurisdiction and authority requirements as the starting point, then verify layout, clearances, hardware function and model documentation with the project designer and supplier. Do not infer regulatory compliance from a product category or a generic guide."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be in a pre-order package for frameless shower hardware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Align the approved glass schedule and cutout drawings with the exact hinge and clamp models, mounting substrate and backing, material and finish codes, and applicable safety-glazing documents. Keep sample approval and model-specific instructions tied to that configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I select the right shower-door seal profile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with the joint geometry and closing angle, then confirm glass thickness and whether the seal is glass-to-glass, wall, jamb or floor. Select the material, magnetic orientation and length from the exact profile drawing rather than from a generic description or photo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be verified before ordering fixed-glass brackets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Confirm the wall-to-glass or glass-to-glass layout, joint angle, glass thickness and preparation, gasket range, backing and fasteners. Check the bracket with adjacent hardware and follow the exact model instructions with the glass fabricator and qualified installer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be specified for a shower stabilizer bar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "State the bar span and angle, wall-to-glass or glass-to-glass arrangement, round or square tube, end terminations, bracket locations, mounting substrate, glass preparation, finish and model drawing. Confirm the bar's structural role in the enclosure design."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is glass thickness alone enough to select shower-door hardware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Match the exact panel dimensions and weight, hinge or clamp model limits, glass preparation, gasket fit and support arrangement. Confirm the approved drawings and applicable safety-glazing requirements with the glass fabricator before tempering."
+      }
     }
   ]
 }

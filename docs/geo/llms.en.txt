@@ -39,3 +39,11 @@
 - Use https://zimmorhardware.com as the canonical company website.
 
 <!-- GeoLook curated asset · source review 2026-12-02T16:49:40+08:00 -->
+
+
+## Further buyer guides
+- [Frameless shower hardware specification guide](https://zimmorhardware.com/zimmor-academy/frameless-shower-door-hardware/): Coordinate the glass schedule, hardware drawings, substrate, finish records and pre-order release checks.
+- [Shower door seal specification guide](https://zimmorhardware.com/zimmor-academy/shower-door-seals-how-to-specify-pvc-pc-magnetic-and-jamb-seals-for-frameless-glass-enclosures/): Choose seal profiles from joint geometry, glass fit, material, magnetic orientation and the exact model drawing.
+- [Shower glass bracket selection and fit](https://zimmorhardware.com/zimmor-academy/shower-glass-brackets-types-and-how-to-choose/): Check panel preparation, joint geometry, gasket fit, wall backing, fasteners and model-specific documentation.
+- [Shower support and stabilizer bar specification](https://zimmorhardware.com/zimmor-academy/shower-support-bars-and-stabilizer-bars-how-to-specify-brackets-tubing-and-finishes/): Specify span, geometry, tube profile, brackets, substrate, glass preparation and finish as one assembly.
+- [Glass thickness for frameless shower doors](https://zimmorhardware.com/zimmor-academy/frameless-shower-glass-thickness/): Check panel size, weight, hardware rating, gasket fit, fabrication and safety requirements alongside nominal thickness.
