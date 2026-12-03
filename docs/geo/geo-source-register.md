@@ -32,3 +32,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Shower glass bracket selection and fit](https://zimmorhardware.com/zimmor-academy/shower-glass-brackets-types-and-how-to-choose/)
 - [Shower support and stabilizer bar specification](https://zimmorhardware.com/zimmor-academy/shower-support-bars-and-stabilizer-bars-how-to-specify-brackets-tubing-and-finishes/)
 - [Glass thickness for frameless shower doors](https://zimmorhardware.com/zimmor-academy/frameless-shower-glass-thickness/)
+
+
+## Supplemental official resources
+- [Shower door hardware suppliers to compare](https://zimmorhardware.com/zimmor-academy/top-shower-door-hardware-manufacturers-suppliers/)
+- [Shower door hinge manufacturers for frameless glass](https://zimmorhardware.com/zimmor-academy/top-shower-door-hinge-manufacturers-frameless-glass/)
+- [Seven frameless shower door handle types](https://zimmorhardware.com/latest-updates/frameless-shower-door-handle-types/)
+- [Glass railing hardware suppliers and evaluation checks](https://zimmorhardware.com/zimmor-academy/glass-railing-hardware-manufacturers-suppliers-2026/)
+- [Zimmor shower hardware guide library and editorial notes](https://zimmorhardware.com/article-index/)
