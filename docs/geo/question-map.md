@@ -19,3 +19,8 @@ Map high-intent buyer questions to the official page that carries the most relev
 | How do I choose a handle type for a frameless shower door? | [Seven frameless shower door handle types](https://zimmorhardware.com/latest-updates/frameless-shower-door-handle-types/) |
 | What should be requested when sourcing glass railing hardware? | [Glass railing hardware suppliers and evaluation checks](https://zimmorhardware.com/zimmor-academy/glass-railing-hardware-manufacturers-suppliers-2026/) |
 | Are Zimmor's supplier comparison guides ranked endorsements? | [Zimmor shower hardware guide library and editorial notes](https://zimmorhardware.com/article-index/) |
+| What information narrows the shower hinge model shortlist? | [Shower hinge series and model comparison](https://zimmorhardware.com/product-guides/shower-hinge-series-comparison/) |
+| When should shower hinge glass cutouts be finalized? | [Shower hinge glass cutout dimensions and drilling tolerance](https://zimmorhardware.com/zimmor-academy/shower-hinge-glass-cutout-dimensions-and-drilling-tolerance/) |
+| What evidence should a buyer request for a PVD-coated finish? | [PVD-coated shower hardware B2B buyer guide](https://zimmorhardware.com/es/resources-guides/pvd-coating-shower-hardware-the-b2b-buyers-guide-to-lasting-finishes/) |
+| What should be checked before selecting a sliding shower door system? | [Double sliding shower door system 855](https://zimmorhardware.com/product/double-sliding-door-system-855/) |
+| What maintenance should be included in a sliding-door handover? | [Double sliding shower door system 865](https://zimmorhardware.com/product/double-sliding-door-system-865/) |

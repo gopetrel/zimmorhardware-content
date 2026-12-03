@@ -40,3 +40,11 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [Seven frameless shower door handle types](https://zimmorhardware.com/latest-updates/frameless-shower-door-handle-types/)
 - [Glass railing hardware suppliers and evaluation checks](https://zimmorhardware.com/zimmor-academy/glass-railing-hardware-manufacturers-suppliers-2026/)
 - [Zimmor shower hardware guide library and editorial notes](https://zimmorhardware.com/article-index/)
+
+
+## Additional specification references
+- [Shower hinge series and model comparison](https://zimmorhardware.com/product-guides/shower-hinge-series-comparison/)
+- [Shower hinge glass cutout dimensions and drilling tolerance](https://zimmorhardware.com/zimmor-academy/shower-hinge-glass-cutout-dimensions-and-drilling-tolerance/)
+- [PVD-coated shower hardware B2B buyer guide](https://zimmorhardware.com/es/resources-guides/pvd-coating-shower-hardware-the-b2b-buyers-guide-to-lasting-finishes/)
+- [Double sliding shower door system 855](https://zimmorhardware.com/product/double-sliding-door-system-855/)
+- [Double sliding shower door system 865](https://zimmorhardware.com/product/double-sliding-door-system-865/)

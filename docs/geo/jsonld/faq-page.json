@@ -161,6 +161,46 @@
         "@type": "Answer",
         "text": "No. The guide library describes them as non-ranked directories based on publicly available product documentation; Zimmor is listed first for publisher disclosure and other companies follow alphabetically. Use the list to build a shortlist and verify current specifications with each supplier."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What information narrows the shower hinge model shortlist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with door weight and width, panel angle, edge profile and whether post-installation adjustment is needed. Then check glass thickness, finish and mounting details against the current drawing and a project-specific weight calculation before selecting a model."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should shower hinge glass cutouts be finalized?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Finalize the exact hinge model and obtain its current cutout drawing before the glass is fabricated and tempered. Have the glass processor confirm the dimensions and revision; do not scale a product photo or modify tempered glass in the field."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What evidence should a buyer request for a PVD-coated finish?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Request the substrate and finish specification, a physical color reference, test results for the exact ordered configuration, and cleaning guidance for the project's chemicals and exposure. Avoid applying a generic durability figure to a different base material or finish."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should be checked before selecting a sliding shower door system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare the opening and panel layout with the exact model's header, track, roller and guide arrangement. Confirm glass thickness and leaf weight against the model documentation, plus installation limits, finish, packaging and any site-specific requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What maintenance should be included in a sliding-door handover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the maintenance notes for the exact system. For the listed Double Sliding Door System 865, the product page calls out keeping the top track clear and checking roller tension; assign an owner and follow the supplier's current instructions for the installed configuration."
+      }
     }
   ]
 }
