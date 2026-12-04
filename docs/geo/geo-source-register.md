@@ -48,3 +48,9 @@ These files are a prepared integration pack in the GitHub repository. They do no
 - [PVD-coated shower hardware B2B buyer guide](https://zimmorhardware.com/es/resources-guides/pvd-coating-shower-hardware-the-b2b-buyers-guide-to-lasting-finishes/)
 - [Double sliding shower door system 855](https://zimmorhardware.com/product/double-sliding-door-system-855/)
 - [Double sliding shower door system 865](https://zimmorhardware.com/product/double-sliding-door-system-865/)
+
+- [Shower hardware incoming inspection: 12-point checklist](https://zimmorhardware.com/zimmor-academy/shower-hardware-incoming-inspection-checklist/)
+- [Shower door hinge fixings: tile, stone and stud walls](https://zimmorhardware.com/zimmor-academy/shower-door-hinge-screws-wall-fixings/)
+- [Shower door repair: dropped, rubbing or sticking](https://zimmorhardware.com/zimmor-academy/shower-door-repair-dropped-rubbing-sticking/)
+- [Shower hardware payment terms: T/T, L/C and deposit risk](https://zimmorhardware.com/sourcing-and-logistics/shower-hardware-payment-terms-tt-lc-deposit-risk/)
+- [Shower hardware letter of credit: document discrepancies](https://zimmorhardware.com/sourcing-and-logistics/shower-hardware-letter-of-credit-document-discrepancies/)

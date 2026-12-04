@@ -1,6 +1,6 @@
 {
   "slug": "zimmorhardware",
-  "generated_at": "2026-12-03T11:42:29+08:00",
+  "generated_at": "2026-12-04T09:23:30+08:00",
   "market": "global",
   "assets": [
     "llms.en.txt",
@@ -12,5 +12,5 @@
     "question-map.md"
   ],
   "status": "source-grounded integration pack; requires live-site placement",
-  "faq_count": 25
+  "faq_count": 30
 }
